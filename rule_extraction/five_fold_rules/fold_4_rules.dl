@@ -1,0 +1,42 @@
+% Fold 4 — J48 diagnostic rules
+% Weka J48: -C 0.25 -M 2; training instances: 847.
+% Leaves: 12; positive-support leaves: 12; zero-support leaves: 0.
+% X denotes a skin-lesion case. Support and errors refer to training cases.
+% These clauses encode the extracted tree, not the fuzzy inference implementation.
+
+% F4_R1 | support: 204 | errors: 16 | confidence: 92.16%
+non_melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, absent).
+
+% F4_R2 | support: 318 | errors: 16 | confidence: 94.97%
+non_melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, typical).
+
+% F4_R3 | support: 79 | errors: 11 | confidence: 86.08%
+non_melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, atypical), regression_structures(X, absent), streaks(X, absent).
+
+% F4_R4 | support: 16 | errors: 6 | confidence: 62.50%
+non_melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, atypical), regression_structures(X, absent), streaks(X, present), dots_and_globules(X, absent).
+
+% F4_R5 | support: 6 | errors: 3 | confidence: 50.00%
+non_melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, atypical), regression_structures(X, absent), streaks(X, present), dots_and_globules(X, regular).
+
+% F4_R6 | support: 22 | errors: 8 | confidence: 63.64%
+melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, atypical), regression_structures(X, absent), streaks(X, present), dots_and_globules(X, irregular).
+
+% F4_R7 | support: 46 | errors: 13 | confidence: 71.74%
+melanoma(X) :- blue_whitish_veil(X, absent), pigment_network(X, atypical), regression_structures(X, present).
+
+% F4_R8 | support: 2 | errors: 0 | confidence: 100.00%
+non_melanoma(X) :- blue_whitish_veil(X, present), dots_and_globules(X, absent), pigment_network(X, absent).
+
+% F4_R9 | support: 2 | errors: 0 | confidence: 100.00%
+non_melanoma(X) :- blue_whitish_veil(X, present), dots_and_globules(X, absent), pigment_network(X, typical).
+
+% F4_R10 | support: 10 | errors: 1 | confidence: 90.00%
+melanoma(X) :- blue_whitish_veil(X, present), dots_and_globules(X, absent), pigment_network(X, atypical).
+
+% F4_R11 | support: 18 | errors: 1 | confidence: 94.44%
+non_melanoma(X) :- blue_whitish_veil(X, present), dots_and_globules(X, regular).
+
+% F4_R12 | support: 124 | errors: 28 | confidence: 77.42%
+melanoma(X) :- blue_whitish_veil(X, present), dots_and_globules(X, irregular).
+

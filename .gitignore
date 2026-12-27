@@ -1,0 +1,21 @@
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Locally generated experimental artifacts
+outputs/
+/dataset_preparation/harmonized_dataset.csv
+/experimental_partitions/SINGLE_MASTER_SPLITS/
+/experimental_partitions/CV_MASTER_SPLITS/
+
+# Local dataset copies (keep original datasets outside the repository)
+PH2Dataset/
+Derm7pt/
+
+# Operating system files
+.DS_Store
+Thumbs.db
