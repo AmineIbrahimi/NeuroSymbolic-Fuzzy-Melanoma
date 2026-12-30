@@ -83,3 +83,21 @@ For fuzzy reasoning, the membership degrees are obtained from image-based attrib
 | Five-fold cross-validation | 70% | Approximately 10% | Approximately 20% |
 
 The corresponding partitions are shared across experimental configurations. In the validation-search protocols, rule-loss and late-fusion weights are selected using validation data before evaluation on the held-out test partition. Five-fold experiments report the mean and sample standard deviation of held-out test metrics.
+
+
+## Citation
+
+If you use this framework in your research, please cite the following paper:
+
+```bibtex
+@misc{Ibrahimi26,
+  author       = {Ibrahimi, Mohamed Amine and Straccia, Umberto},
+  title        = {A Neuro-Symbolic Fuzzy Rule-based Approach for Melanoma Classification},
+  year         = {2026},
+  howpublished = {Research Square preprint},
+  doi          = {10.21203/rs.3.rs-10142900/v1},
+  url          = {https://www.researchsquare.com/article/rs-10142900/v1},
+  note         = {Version 1}
+}
+```
+
