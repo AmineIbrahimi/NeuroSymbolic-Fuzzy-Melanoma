@@ -84,6 +84,9 @@ For fuzzy reasoning, the membership degrees are obtained from image-based attrib
 
 The corresponding partitions are shared across experimental configurations. In the validation-search protocols, rule-loss and late-fusion weights are selected using validation data before evaluation on the held-out test partition. Five-fold experiments report the mean and sample standard deviation of held-out test metrics.
 
+### Experimental results
+
+The `results/` directory contains the individual test-fold results for the main experimental configurations and the confusion matrix of the proposed multimodal framework with fuzzy late fusion under the single-split protocol.
 
 ## Citation
 
