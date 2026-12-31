@@ -1,0 +1,56 @@
+Experimental setting,Method,Fold,Balanced ACC,ROC-AUC,PR-AUC,Macro F1,Melanoma PRE,Sensitivity,Specificity,Melanoma F1
+Image-only,Image-only baseline,1,0.7020,0.8375,0.6527,0.7230,0.6829,0.4746,0.9293,0.5600
+Image-only,Image-only baseline,2,0.6997,0.8623,0.6947,0.7271,0.7429,0.4483,0.9511,0.5591
+Image-only,Image-only baseline,3,0.7265,0.8667,0.6880,0.7428,0.6739,0.5345,0.9185,0.5962
+Image-only,Image-only baseline,4,0.7419,0.8711,0.6678,0.7434,0.6140,0.6034,0.8804,0.6087
+Image-only,Image-only baseline,5,0.7288,0.9257,0.8566,0.7738,1.0000,0.4576,1.0000,0.6279
+Image-only,Image-only + rule-loss,1,0.7128,0.8514,0.6771,0.7404,0.7568,0.4746,0.9511,0.5833
+Image-only,Image-only + rule-loss,2,0.7292,0.8632,0.6826,0.7472,0.6889,0.5345,0.9239,0.6019
+Image-only,Image-only + rule-loss,3,0.6947,0.8671,0.6758,0.7143,0.6585,0.4655,0.9239,0.5455
+Image-only,Image-only + rule-loss,4,0.7129,0.8659,0.6800,0.7217,0.6078,0.5345,0.8913,0.5688
+Image-only,Image-only + rule-loss,5,0.6949,0.9319,0.8685,0.7357,1.0000,0.3898,1.0000,0.5610
+Image-only,Image-only + late fusion,1,0.7365,0.9006,0.7114,0.7447,0.6415,0.5763,0.8967,0.6071
+Image-only,Image-only + late fusion,2,0.7764,0.8925,0.7164,0.7716,0.6393,0.6724,0.8804,0.6555
+Image-only,Image-only + late fusion,3,0.8336,0.9240,0.7867,0.8201,0.6923,0.7759,0.8913,0.7317
+Image-only,Image-only + late fusion,4,0.7819,0.9064,0.7647,0.7802,0.6610,0.6724,0.8913,0.6667
+Image-only,Image-only + late fusion,5,0.7813,0.8965,0.7349,0.7846,0.6842,0.6610,0.9016,0.6724
+Attribute-trained image-only inference,Attribute-trained baseline,1,0.7549,0.8535,0.7348,0.7875,0.8421,0.5424,0.9674,0.6598
+Attribute-trained image-only inference,Attribute-trained baseline,2,0.6974,0.8050,0.6576,0.7185,0.6750,0.4655,0.9293,0.5510
+Attribute-trained image-only inference,Attribute-trained baseline,3,0.6960,0.8476,0.6942,0.7313,0.8571,0.4138,0.9783,0.5581
+Attribute-trained image-only inference,Attribute-trained baseline,4,0.7134,0.8288,0.6263,0.7171,0.5818,0.5517,0.8750,0.5664
+Attribute-trained image-only inference,Attribute-trained baseline,5,0.7176,0.9307,0.8516,0.7596,0.9630,0.4407,0.9945,0.6047
+Attribute-trained image-only inference,Attribute-trained + rule-loss,1,0.7549,0.8756,0.7445,0.7875,0.8421,0.5424,0.9674,0.6598
+Attribute-trained image-only inference,Attribute-trained + rule-loss,2,0.7314,0.8415,0.7099,0.7569,0.7500,0.5172,0.9457,0.6122
+Attribute-trained image-only inference,Attribute-trained + rule-loss,3,0.7238,0.8822,0.7222,0.7385,0.6596,0.5345,0.9130,0.5905
+Attribute-trained image-only inference,Attribute-trained + rule-loss,4,0.6657,0.8462,0.6320,0.6872,0.6571,0.3966,0.9348,0.4946
+Attribute-trained image-only inference,Attribute-trained + rule-loss,5,0.7572,0.9253,0.8511,0.7987,0.9394,0.5254,0.9891,0.6739
+Attribute-trained image-only inference,Attribute-trained + late fusion,1,0.7610,0.8970,0.7836,0.7844,0.7727,0.5763,0.9457,0.6602
+Attribute-trained image-only inference,Attribute-trained + late fusion,2,0.8050,0.8863,0.7042,0.7961,0.6667,0.7241,0.8859,0.6942
+Attribute-trained image-only inference,Attribute-trained + late fusion,3,0.8363,0.9201,0.8170,0.8247,0.7031,0.7759,0.8967,0.7377
+Attribute-trained image-only inference,Attribute-trained + late fusion,4,0.7787,0.9107,0.7850,0.7820,0.6786,0.6552,0.9022,0.6667
+Attribute-trained image-only inference,Attribute-trained + late fusion,5,0.7813,0.8965,0.7349,0.7846,0.6842,0.6610,0.9016,0.6724
+Multimodal baseline,Concatenation,1,0.7298,0.8664,0.7047,0.7572,0.7692,0.5085,0.9511,0.6122
+Multimodal baseline,Concatenation,2,0.7251,0.8750,0.7369,0.7584,0.8235,0.4828,0.9674,0.6087
+Multimodal baseline,Concatenation,3,0.7496,0.8656,0.7080,0.7616,0.6800,0.5862,0.9130,0.6296
+Multimodal baseline,Concatenation,4,0.7033,0.8479,0.6606,0.7227,0.6667,0.4828,0.9239,0.5600
+Multimodal baseline,Concatenation,5,0.7572,0.9373,0.8605,0.7987,0.9394,0.5254,0.9891,0.6739
+Multimodal baseline,Multiplication,1,0.8403,0.9446,0.8515,0.8462,0.7857,0.7458,0.9348,0.7652
+Multimodal baseline,Multiplication,2,0.8095,0.8778,0.7261,0.8188,0.7547,0.6897,0.9293,0.7207
+Multimodal baseline,Multiplication,3,0.7718,0.9175,0.8088,0.7918,0.7609,0.6034,0.9402,0.6731
+Multimodal baseline,Multiplication,4,0.8109,0.9228,0.7992,0.7983,0.6615,0.7414,0.8804,0.6992
+Multimodal baseline,Multiplication,5,0.8223,0.9709,0.9260,0.8561,0.9286,0.6610,0.9836,0.7723
+Multimodal baseline,Summation,1,0.7531,0.8710,0.7547,0.7650,0.6863,0.5932,0.9130,0.6364
+Multimodal baseline,Summation,2,0.7514,0.8666,0.7358,0.7778,0.7805,0.5517,0.9511,0.6465
+Multimodal baseline,Summation,3,0.7819,0.8609,0.7132,0.7802,0.6610,0.6724,0.8913,0.6667
+Multimodal baseline,Summation,4,0.7233,0.8730,0.7155,0.7435,0.6977,0.5172,0.9293,0.5941
+Multimodal baseline,Summation,5,0.7545,0.9402,0.8534,0.7937,0.9118,0.5254,0.9836,0.6667
+Multimodal rule integration,Multimodal multiplication + rule-loss,1,0.7867,0.9309,0.8187,0.8002,0.7451,0.6441,0.9293,0.6909
+Multimodal rule integration,Multimodal multiplication + rule-loss,2,0.8036,0.9182,0.7944,0.8165,0.7647,0.6724,0.9348,0.7156
+Multimodal rule integration,Multimodal multiplication + rule-loss,3,0.8385,0.9344,0.8272,0.8366,0.7458,0.7586,0.9185,0.7521
+Multimodal rule integration,Multimodal multiplication + rule-loss,4,0.7746,0.9226,0.7855,0.7965,0.7778,0.6034,0.9457,0.6796
+Multimodal rule integration,Multimodal multiplication + rule-loss,5,0.8622,0.9625,0.8901,0.8773,0.8654,0.7627,0.9617,0.8108
+Multimodal rule integration,Multimodal multiplication + late fusion,1,0.8433,0.9372,0.8347,0.8433,0.7627,0.7627,0.9239,0.7627
+Multimodal rule integration,Multimodal multiplication + late fusion,2,0.8068,0.9069,0.7389,0.8141,0.7407,0.6897,0.9239,0.7143
+Multimodal rule integration,Multimodal multiplication + late fusion,3,0.8440,0.9263,0.8406,0.8460,0.7719,0.7586,0.9293,0.7652
+Multimodal rule integration,Multimodal multiplication + late fusion,4,0.8272,0.9330,0.8094,0.8253,0.7288,0.7414,0.9130,0.7350
+Multimodal rule integration,Multimodal multiplication + late fusion,5,0.7841,0.9291,0.8140,0.7890,0.6964,0.6610,0.9071,0.6783
